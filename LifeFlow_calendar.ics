@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//LifeFlow//Personal Planner//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:lifeflow-task-4@lifeflow.local
+DTSTAMP:20261212T115058Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Настроить рабочее место
+DESCRIPTION:Навести порядок\nСтатус: Выполнено\nПриоритет: Низкий
+END:VEVENT
+BEGIN:VEVENT
+UID:lifeflow-task-1@lifeflow.local
+DTSTAMP:20261212T115058Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Подготовить план курсовой
+DESCRIPTION:Разбить работу на этапы\nСтатус: В работе\nПриоритет: Высокий
+END:VEVENT
+BEGIN:VEVENT
+UID:lifeflow-task-2@lifeflow.local
+DTSTAMP:20261212T115058Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Изучить тему следующей пары
+DESCRIPTION:Подготовить краткие заметки\nСтатус: К выполнению\nПриоритет: Средний
+END:VEVENT
+BEGIN:VEVENT
+UID:lifeflow-task-3@lifeflow.local
+DTSTAMP:20261212T115058Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Продумать идею ролика
+DESCRIPTION:Собрать идеи для видео\nСтатус: К выполнению\nПриоритет: Средний
+END:VEVENT
+END:VCALENDAR
