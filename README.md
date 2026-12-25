@@ -34,3 +34,8 @@ py -m pip install pyinstaller
 py -m PyInstaller --noconfirm --windowed --name LifeFlow main.py
 ```
 EXE появится в `dist`.
+
+## Главное меню
+![Главное меню](Главное%20меню.png)
+## Kanban-доска
+![Kanban-доска](Kanban-доска.png)
